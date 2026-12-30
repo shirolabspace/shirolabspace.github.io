@@ -1,4 +1,17 @@
 ---
 layout: default
-# Index page
+title: Home
 ---
+<section aria-labelledby="shirolab-intro">
+<h1 id="shirolab-intro">ShiroLab</h1>
+<p>위협 인텔리전스를 바탕으로 탐지 기술을 연구하고 검증하는 기술 블로그입니다.</p>
+</section>
+{% assign sections = 'Projects|Research|Learning' | split: '|' %}
+{% assign labels = 'Featured Projects|Selected Research|Recent Learning' | split: '|' %}
+{% for section in sections %}
+{% assign entries = site.categories[section] | where_exp: 'entry', 'entry.hidden != true' %}
+{% if entries.size > 0 %}<section><h2>{{ labels[forloop.index0] }}</h2><ul>
+{% for post in entries limit: 3 %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endfor %}</ul></section>{% endif %}
+{% endfor %}
+{% assign recent = site.posts | where_exp: 'entry', 'entry.hidden != true' %}
+{% if recent.size > 0 %}<section><h2>최근 게시글</h2><ul>{% for post in recent limit: 10 %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endfor %}</ul></section>{% endif %}
