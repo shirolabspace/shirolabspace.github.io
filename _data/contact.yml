@@ -1,5 +1,8 @@
 - type: github
   icon: 'fab fa-github'
+- type: linkedin
+  icon: 'fab fa-linkedin'
+  url: 'https://www.linkedin.com/in/sujin-shin-016b1a368/'
 - type: rss
   icon: 'fas fa-rss'
   noblank: true
