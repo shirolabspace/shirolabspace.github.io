@@ -26,5 +26,5 @@ ShiroLab은 Detection Engineering을 중심으로 기술 학습, 개인 연구 �
 
 ### Connect
 
-- GitHub: https://github.com/shirolabspace
-- LinkedIn: https://www.linkedin.com/in/sujin-shin-016b1a368/
+- GitHub: [https://github.com/shirolabspace](https://github.com/shirolabspace){: style="overflow-wrap: anywhere;" }
+- LinkedIn: [https://www.linkedin.com/in/sujin-shin-016b1a368/](https://www.linkedin.com/in/sujin-shin-016b1a368/){: style="overflow-wrap: anywhere;" }
