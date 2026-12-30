@@ -14,7 +14,7 @@ permalink: /threat-insights/
 
 ## 발행된 글
 
-{% assign entries = site.categories['Threat Insights'] | where_exp: 'entry', 'entry.hidden != true' | sort: 'date' | reverse %}
+{% assign entries = site.categories['Threat Insights'] | where_exp: 'entry', 'entry.hidden != true' %}
 {% for post in entries %}
 - [{{ post.title }}]({{ post.url | relative_url }}) · {{ post.date | date: '%Y-%m-%d' }}
 {% else %}
